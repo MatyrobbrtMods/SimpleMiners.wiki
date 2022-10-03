@@ -1,3 +1,13 @@
+# Miner Packs
+Miner packs are "special" data / resource packs used by SimpleMiners for defining catalysts / miners.  
+Miner packs are located in the `simpleminers/packs/` folder, and behave like global data / resource packs. Each miner pack can either be a sub-folder or a `.zip` file. Packs **_must_** have a valid `pack.mcmeta` file! Check out the [Unofficial Minecraft Wiki](https://minecraft.fandom.com/wiki/Resource_Pack), specifically the Contents section.
+
+Miners and catalysts can be loaded from miner packs accordingly:
+- miners will be loaded from the `miners/` folder in the pack, the name of the miner being `<fileName>_ore` where `<fileName>` is the name of the json file defining the pack
+- catalysts will be loaded from the `catalysts.json` file in the pack
+
+Checkout the built-in [Ore Miner Pack](https://github.com/MatyrobbrtMods/SimpleMiners/tree/7d392d2c1609a0ae369ac840d74ae582c324008b/src/packs/generated/ore) as an example.
+
 # Built-in Packs
 **Built-in packs** are miner packs provided by SimpleMiners by default.
 The list of built-in packs includes, _but is not limited to_: Ore Miner Pack, Wood Miner Pack, BYG Compatibility Pack, Mekanism Compatibility Pack,
