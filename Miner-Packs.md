@@ -9,6 +9,8 @@ Miners and catalysts can be loaded from miner packs accordingly:
 Checkout the built-in [Ore Miner Pack](https://github.com/MatyrobbrtMods/SimpleMiners/tree/7d392d2c1609a0ae369ac840d74ae582c324008b/src/packs/generated/ore) as an example.  
 Also, the [Schemas](https://github.com/MatyrobbrtMods/SimpleMiners/wiki/Json-Schemas) page explains the structure of the json files defining miners and catalysts.
 
+### It is important that the client and server have the same miner packs, to not cause registry desyncs.
+
 # Built-in Packs
 **Built-in packs** are miner packs provided by SimpleMiners by default.
 The list of built-in packs includes, _but is not limited to_: Ore Miner Pack, Wood Miner Pack, BYG Compatibility Pack, Mekanism Compatibility Pack,
@@ -37,7 +39,8 @@ The `/simpleminers builtinPacks enable <packName>` can enable a built-in pack wi
 Usage: `/simpleminers builtinPacks extract <packName> [overwrite]`  
 This command extracts a built-in pack into the `simpleminers/packs/<packName>` folder.
 - `packName`: the name of the built-in pack to extract
-- `overwrite` if to overwrite a pack at that path, if one exists already. **The effects of this option cannot be reversed!** Defaults to `false`
+- `overwrite` if to overwrite a pack at that path, if one exists already. **The effects of this option cannot be reversed!** Defaults to `false`  
+Once extracted, a pack may be modified as you wish.
 ### List
 ![image](https://user-images.githubusercontent.com/65940752/193601487-2b05648d-64a8-4769-bad0-3744f4242167.png)
 The `/simpleminers builtinPacks list` command can be used in order to list all available built-in packs.  
