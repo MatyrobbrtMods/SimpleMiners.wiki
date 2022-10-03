@@ -6,7 +6,8 @@ Miners and catalysts can be loaded from miner packs accordingly:
 - miners will be loaded from the `miners/` folder in the pack, the name of the miner being `<fileName>_ore` where `<fileName>` is the name of the json file defining the pack
 - catalysts will be loaded from the `catalysts.json` file in the pack
 
-Checkout the built-in [Ore Miner Pack](https://github.com/MatyrobbrtMods/SimpleMiners/tree/7d392d2c1609a0ae369ac840d74ae582c324008b/src/packs/generated/ore) as an example.
+Checkout the built-in [Ore Miner Pack](https://github.com/MatyrobbrtMods/SimpleMiners/tree/7d392d2c1609a0ae369ac840d74ae582c324008b/src/packs/generated/ore) as an example.  
+Also, the [Schemas](https://github.com/MatyrobbrtMods/SimpleMiners/wiki/Json-Schemas) page explains the structure of the json files defining miners and catalysts.
 
 # Built-in Packs
 **Built-in packs** are miner packs provided by SimpleMiners by default.
