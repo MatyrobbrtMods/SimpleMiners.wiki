@@ -27,3 +27,10 @@ Usage: `/simpleminers builtinPacks extract <packName> [overwrite]`
 This command extracts a built-in pack into the `simpleminers/packs/<packName>` folder.
 - `packName`: the name of the built-in pack to extract
 - `overwrite` if to overwrite a pack at that path, if one exists already. **The effects of this option cannot be reversed!** Defaults to `false`
+### List
+![image](https://user-images.githubusercontent.com/65940752/193601487-2b05648d-64a8-4769-bad0-3744f4242167.png)
+The `/simpleminers builtinPacks list` command can be used in order to list all available built-in packs.  
+This command also shows the status of the pack (if it is overridden or disabled).
+- clicking the pack name will copy its name to the clipboard;
+- clicking the `extract` / `overwrite` word in aqua / red will extract the pack, overwriting it if it exists.
+- clicking the green `disable` / `enable` words will disable / enable the pack. (see [the enable command](#enable))
