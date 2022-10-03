@@ -1,2 +1,29 @@
 # Built-in Packs
 **Built-in packs** are miner packs provided by SimpleMiners by default.
+The list of built-in packs includes, _but is not limited to_: Ore Miner Pack, Wood Miner Pack, BYG Compatibility Pack, Mekanism Compatibility Pack,
+Powah Compatibility Pack.  
+Built-in packs can be disabled in the `simpleminers/packs/builtins.json` file, using the following structure:
+```json5
+{
+  // Can be "blacklist" or "whitelist"
+  "mode": mode,
+  // A list of packs to disable / enable based on the specified mode (whitelist enables only the packs listed here, blacklist enables all but the packs listed here)
+  "packs": [],
+
+  // A list of packs to explicitly disable. Example: ["oreMinerPack", "woodMinerPack", "mekanismMinerPack"]
+  "disabled": []
+}
+```
+
+Built-in packs can be overridden by adding a miner pack with the same name. Ex: in order to override the `oreMinerPack` pack, you create a miner pack in `simpleminers/packs/oreMinerPack`.  
+## Commands
+Built-in packs can be disabled, enabled, listed or extracted using the `/simpleminers builtinPacks` command, which requires the `admin` permission on servers!
+### Disable
+The `/simpleminers builtinPacks disable <packName>` can disable a built-in pack with the given name, by adding it to the `disabled` list in the `builtins.json` file.
+### Enable
+The `/simpleminers builtinPacks enable <packName>` can enable a built-in pack with the given name, by removing it from the `disabled` list in the `builtins.json` file, **ONLY IF** it is disabled.
+### Extract
+Usage: `/simpleminers builtinPacks extract <packName> [overwrite]`  
+This command extracts a built-in pack into the `simpleminers/packs/<packName>` folder.
+- `packName`: the name of the built-in pack to extract
+- `overwrite` if to overwrite a pack at that path, if one exists already. **The effects of this option cannot be reversed!** Defaults to `false`
