@@ -6,7 +6,7 @@ Result predicates are applied on miner results, and determine if the miner is ab
   // additional fields as specified by the type
 }
 ```
-# BuiltIn types
+# Built-in types
 SimpleMiners provides the following result predicates by default. Mods may add their own custom predicate.
 
 ## `minecraft:in_dimension`
