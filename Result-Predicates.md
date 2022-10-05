@@ -37,6 +37,7 @@ See the [FCW Documentation](https://forge.gemwire.uk/wiki/Holders) on HolderSets
   "type": "minecraft:in_biome",
   // A HolderSet of the biome(s) to check for
   "biomes": "minecraft:desert"
+}
 ```
 
 ## `minecraft:position`
