@@ -1,1 +1,1 @@
-The official SimpleMiners wiki can be found [here](https://docs.matyrobbrt.com/simpleminers/).
+# The official SimpleMiners wiki has been moved [here](https://docs.matyrobbrt.com/simpleminers/)
